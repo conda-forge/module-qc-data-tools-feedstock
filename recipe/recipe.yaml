@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: module-qc-data-tools
-  version: "1.7.2"
+  version: "1.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/module_qc_data_tools-${{ version }}.tar.gz
-  sha256: 33017d8c2414b0331f5f9eaa64c233045935c6ad2e31b6d18fe3f081d59f2e34
+  sha256: 562bcba5e7294c805cafbf16bd64cb4853de15aadbcf4492fd92d68e74f7618e
 
 build:
   number: 0
